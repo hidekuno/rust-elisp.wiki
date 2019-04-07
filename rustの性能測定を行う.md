@@ -5,6 +5,7 @@ sudo yum install  valgrind
 cargo install cargo-profiler
 export PATH=$PATH:/home/kunohi/.cargo/bin
 cargo build --release --bin profile_lisp
+cargo profiler callgrind --bin ./target/release/profile_lisp -n 10
 ```
 結果
 ```
