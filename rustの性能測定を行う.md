@@ -4,16 +4,15 @@ yum search  valgrind
 sudo yum install  valgrind
 cargo install cargo-profiler
 export PATH=$PATH:/home/kunohi/.cargo/bin
-cargo build --release --bin lisp
-cargo profiler callgrind --bin ./target/release/lisp -n 10
+cargo build --release --bin profile_lisp
 ```
 結果
 ```
-[kunohi@centos7-dev-docker rust-elisp]$ cargo profiler callgrind --bin ./target/release/lisp -n 10
+[kunohi@centos7-dev-docker rust-elisp]$ cargo profiler callgrind --bin ./target/release/profile_lisp -n 10
 
-Profiling lisp with callgrind...
+Profiling profile_lisp with callgrind...
 
-Total Instructions...2,731,409,398
+Total Instructions...2,735,309,494
 
 633,636,270 (23.2%) ???:_int_free
 -----------------------------------------------------------------------
@@ -21,7 +20,7 @@ Total Instructions...2,731,409,398
 -----------------------------------------------------------------------
 344,019,525 (12.6%) ???:malloc
 -----------------------------------------------------------------------
-164,101,047 (6.0%) ???:elisp::lisp
+168,001,099 (6.1%) ???:elisp::lisp
 -----------------------------------------------------------------------
 137,607,664 (5.0%) ???:free
 -----------------------------------------------------------------------
@@ -36,5 +35,5 @@ Total Instructions...2,731,409,398
 60,203,374 (2.2%) alloc.rs:__rdl_alloc
 -----------------------------------------------------------------------
 
-[kunohi@centos7-dev-docker rust-elisp]$ 
+[kunohi@centos7-dev-docker rust-elisp]$
 ```
