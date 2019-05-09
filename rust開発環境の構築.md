@@ -30,6 +30,11 @@ cargo test --lib
 cargo build --release --bin lisp
 ```
 
+プログラムのビルド(GUIモード)
+```
+cargo build --release --bin glisp
+```
+
 debugの方法
 ```
 RUST_LOG=debug cargo run --bin lisp
