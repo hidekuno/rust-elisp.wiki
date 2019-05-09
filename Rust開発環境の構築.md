@@ -1,0 +1,37 @@
+下記URLよりrust-mode.elを入手し、適切な場所へインストール
+```
+https://github.com/rust-lang/rust-mode
+```
+
+設定ファイル(.emacs.d/init.elか.emacs)に下記内容を追記する
+```
+(load-file "~/.emacs.d/rust-mode.el")
+(setq rust-format-on-save t)
+```
+
+プロジェクトの開始
+```
+cargo init --lib elisp
+mv elisp rust-elisp
+```
+
+プログラムの実行
+```
+cargo run --bin lisp
+```
+
+テストの実行
+```
+cargo test --lib
+```
+
+プログラムのビルド
+```
+cargo build --release --bin lisp
+```
+
+debugの方法
+```
+RUST_LOG=debug cargo run --bin lisp
+```
+
