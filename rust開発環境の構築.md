@@ -12,7 +12,7 @@ https://github.com/rust-lang/rust-mode
 プロジェクトの開始
 ```
 cargo init --lib elisp
-mv elisp rust-elisp
+cargo init --bin glisp
 ```
 
 プログラムの実行
