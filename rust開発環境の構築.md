@@ -27,6 +27,7 @@ cargo test --lib
 
 プログラムのビルド
 ```
+cargo build --release --lib 
 cargo build --release --bin lisp
 ```
 
