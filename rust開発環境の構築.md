@@ -40,4 +40,8 @@ debugの方法
 ```
 RUST_LOG=debug cargo run --bin lisp
 ```
-
+条件付きコンパイル、テスト、実行
+```
+cargo run --features thread --bin lisp
+cargo test --lib --features thread
+```
