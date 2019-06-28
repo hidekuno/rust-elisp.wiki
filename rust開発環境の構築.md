@@ -25,6 +25,11 @@ cargo run --bin lisp
 cargo test --lib
 ```
 
+テストの実行(シングルスレッドを指定,どこで無限ループしているかチェックするため)
+```
+cargo test -- --test-threads=1
+```
+
 プログラムのビルド
 ```
 cargo build --release --lib 
