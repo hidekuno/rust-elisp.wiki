@@ -49,4 +49,23 @@ RUST_LOG=debug cargo run --bin lisp
 ```
 cargo run --features thread --bin lisp
 cargo test --lib --features thread
+
+```
+macosでwasmの開発環境を構築した
+```
+brew uninstall rust
+curl https://sh.rustup.rs -sSf | sh
+warning: tool `rustfmt` is already installed, remove it from `/Users/kunohi/.cargo/bin`, then run `rustup update` to have rustup manage this tool.
+warning: tool `cargo-fmt` is already installed, remove it from `/Users/kunohi/.cargo/bin`, then run `rustup update` to have rustup manage this tool.
+
+rm /Users/kunohi/.cargo/bin/rustfmt 
+rm /Users/kunohi/.cargo/bin/cargo-fmt 
+source ~/.cargo/env
+rustup update
+rustup target add wasm32-unknown-unknown
+cargo install --git https://github.com/alexcrichton/wasm-gc
+
+cargo new --lib project_name
+cargo build --target=wasm32-unknown-unknown
+wasm-gc target/wasm32-unknown-unknown/debug/project_name.wasm project_name.min.wasm
 ```
