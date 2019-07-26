@@ -49,7 +49,10 @@ RUST_LOG=debug cargo run --bin lisp
 ```
 cargo run --features thread --bin lisp
 cargo test --lib --features thread
-
+```
+シリアルでテストを行う(手順に依存するテストを実施する場合
+```
+cargo test --bin weblisp -- --test-threads=1
 ```
 macosでwasmの開発環境を構築した
 ```
