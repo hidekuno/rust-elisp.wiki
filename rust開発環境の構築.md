@@ -72,3 +72,8 @@ cargo new --lib project_name
 cargo build --target=wasm32-unknown-unknown
 wasm-gc target/wasm32-unknown-unknown/debug/project_name.wasm project_name.min.wasm
 ```
+デバッガの導入
+```
+sudo yum install rust-gdb
+rust-gdb target/debug/lisp
+```
