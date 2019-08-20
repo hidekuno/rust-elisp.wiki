@@ -77,3 +77,8 @@ wasm-gc target/wasm32-unknown-unknown/debug/project_name.wasm project_name.min.w
 sudo yum install rust-gdb
 rust-gdb target/debug/lisp
 ```
+
+env_loggerの使い方
+```
+RUST_LOG=weblisp=debug cargo run --bin weblisp
+```
