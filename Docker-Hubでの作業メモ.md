@@ -22,6 +22,7 @@ docker run -e DISPLAY=docker.for.mac.localhost:0 --name glisp  rust-elisp /root/
 (load-file "/root/rust-elisp/glisp/samples/sicp/painter.scm")
 (load-file "/root/rust-elisp/glisp/samples/sicp/wave.scm")
 (load-file "/root/rust-elisp/glisp/samples/sicp/roger.scm")
+(load-file "/root/rust-elisp/glisp/samples/sicp/fractal.scm")
 ((square-limit wave 4) frame)
 ((square-limit roger 4) gframe)
 ```
