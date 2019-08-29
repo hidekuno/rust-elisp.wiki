@@ -12,10 +12,15 @@ docker pull hidekuno/rust-elisp
 xhost + local:dd9847ccf5c7
 docker run --name glisp -e DISPLAY=172.16.43.12:0.0 hidekuno/rust-elisp /root/glisp
 ```
-簡単に動かすやり方(macos)
+簡単に動かすやり方(macos) ※Xquartzが必要
 ```
 docker pull hidekuno/rust-elisp
 docker run --name glisp -e DISPLAY=docker.for.mac.localhost:0 hidekuno/rust-elisp /root/glisp
+```
+簡単に動かすやり方(CLIのみ)
+```
+docker pull hidekuno/rust-elisp
+docker run -it --name elisp hidekuno/rust-elisp /root/lisp
 ```
 
 サンプルプログラムの動かした(例)
