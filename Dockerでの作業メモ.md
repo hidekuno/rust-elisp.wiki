@@ -1,3 +1,11 @@
+buildのやり方
+```
+docker build --target=glisp -t hidekuno/rust-elisp .
+docker login
+docker push hidekuno/rust-elisp
+docker logout
+```
+
 簡単に動かすやり方(Linux)
 ```
 docker pull hidekuno/rust-elisp
