@@ -18,12 +18,6 @@ docker pull hidekuno/rust-elisp
 docker run --name glisp -e DISPLAY=docker.for.mac.localhost:0 hidekuno/rust-elisp /root/glisp
 ```
 
-Macでdockerを用いて起動する方法
-```
-docker build --tag=rust-elisp --file=Dockerfile .
-docker run -e DISPLAY=docker.for.mac.localhost:0 --name glisp  rust-elisp /root/glisp
-```
-
 サンプルプログラムの動かした(例)
 ```
 (load-file "/root/sicp/abstract-data.scm")
