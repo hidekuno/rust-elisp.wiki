@@ -18,12 +18,11 @@ docker run -e DISPLAY=docker.for.mac.localhost:0 --name glisp  rust-elisp /root/
 
 サンプルプログラムの動かした(例)
 ```
-(load-file "/root/rust-elisp/glisp/samples/sicp/abstract-data.scm")
-(load-file "/root/rust-elisp/glisp/samples/sicp/painter.scm")
-(load-file "/root/rust-elisp/glisp/samples/sicp/wave.scm")
-(load-file "/root/rust-elisp/glisp/samples/sicp/roger.scm")
-(load-file "/root/rust-elisp/glisp/samples/sicp/demo.scm")
-(load-file "/root/rust-elisp/glisp/samples/sicp/fractal.scm")
-((square-limit wave 4) frame)
-((square-limit roger 4) gframe)
+(load-file "/root/sicp/abstract-data.scm")
+(load-file "/root/sicp/painter.scm")
+(load-file "/root/sicp/wave.scm")
+(load-file "/root/sicp/roger.scm")
+(load-file "/root/sicp/demo.scm")
+(load-file "/root/sicp/fractal.scm")
+(demo)
 ```
