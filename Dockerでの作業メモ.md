@@ -9,7 +9,7 @@ docker logout
 簡単に動かすやり方(Linux)
 ```
 docker pull hidekuno/rust-elisp
-xhost + local:dd9847ccf5c7
+xhost +
 docker run --name glisp -e DISPLAY=172.16.43.12:0.0 hidekuno/rust-elisp /root/glisp
 ```
 簡単に動かすやり方(macos) ※Xquartzが必要
