@@ -62,9 +62,6 @@ https://wasm-dev-book.netlify.com/tools-and-services.html
 ```
 brew uninstall rust
 curl https://sh.rustup.rs -sSf | sh
-warning: tool `rustfmt` is already installed, remove it from `/Users/kunohi/.cargo/bin`, then run `rustup update` to have rustup manage this tool.
-warning: tool `cargo-fmt` is already installed, remove it from `/Users/kunohi/.cargo/bin`, then run `rustup update` to have rustup manage this tool.
-
 rm /Users/kunohi/.cargo/bin/rustfmt 
 rm /Users/kunohi/.cargo/bin/cargo-fmt 
 source ~/.cargo/env
