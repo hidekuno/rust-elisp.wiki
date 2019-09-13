@@ -54,7 +54,7 @@ cargo test --lib --features thread
 ```
 cargo test --lib -- --test-threads=1
 ```
-macosでwasmの開発環境を構築した
+macでwasmの開発環境を構築した(https://rustwasm.github.io/docs/wasm-pack/prerequisites/non-rustup-setups.html)
 ```
 brew uninstall rust
 curl https://sh.rustup.rs -sSf | sh
