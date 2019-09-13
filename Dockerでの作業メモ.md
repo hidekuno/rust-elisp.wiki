@@ -17,6 +17,11 @@ docker run --name glisp -e DISPLAY=172.16.43.12:0.0 hidekuno/rust-elisp /root/gl
 docker pull hidekuno/rust-elisp
 docker run --name glisp -e DISPLAY=docker.for.mac.localhost:0 hidekuno/rust-elisp /root/glisp
 ```
+標準出力の確認
+```
+docker logs glisp
+```
+
 簡単に動かすやり方(CLIのみ)
 ```
 docker pull hidekuno/rust-elisp
