@@ -73,6 +73,14 @@ cargo new --lib project_name
 cargo build --target=wasm32-unknown-unknown
 wasm-gc target/wasm32-unknown-unknown/debug/project_name.wasm project_name.min.wasm
 ```
+
+CentOSでwasmの開発環境を構築した
+```
+curl https://sh.rustup.rs -sSf | sh -s -- -y
+rustup target add wasm32-unknown-unknown
+cargo install wasm-pack
+```
+
 デバッガの導入
 ```
 sudo yum install rust-gdb
