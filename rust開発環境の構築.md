@@ -80,6 +80,11 @@ curl https://sh.rustup.rs -sSf | sh -s -- -y
 rustup target add wasm32-unknown-unknown
 # cargo install cargo-generate
 cargo install wasm-pack
+
+cargo new --lib wasmlisp
+wasm-pack build
+npm install
+npm run lisp
 ```
 
 デバッガの導入
