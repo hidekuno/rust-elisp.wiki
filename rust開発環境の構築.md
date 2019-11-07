@@ -78,7 +78,7 @@ CentOSでwasmの開発環境を構築した
 ```
 curl https://sh.rustup.rs -sSf | sh -s -- -y
 rustup target add wasm32-unknown-unknown
-cargo install cargo-generate
+# cargo install cargo-generate
 cargo install wasm-pack
 ```
 
