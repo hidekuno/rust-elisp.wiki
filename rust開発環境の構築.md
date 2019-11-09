@@ -67,11 +67,7 @@ rm /Users/kunohi/.cargo/bin/cargo-fmt
 source ~/.cargo/env
 rustup update
 rustup target add wasm32-unknown-unknown
-cargo install --git https://github.com/alexcrichton/wasm-gc
-
-cargo new --lib project_name
-cargo build --target=wasm32-unknown-unknown
-wasm-gc target/wasm32-unknown-unknown/debug/project_name.wasm project_name.min.wasm
+cargo install wasm-pack
 ```
 
 CentOSでwasmの開発環境を構築した
