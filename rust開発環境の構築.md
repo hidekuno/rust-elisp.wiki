@@ -54,6 +54,10 @@ cargo test --lib --features thread
 ```
 cargo test --lib -- --test-threads=1
 ```
+crates(外部パッケージ)の更新
+```
+cargo update
+```
 macでwasmの開発環境を構築した
 
 https://rustwasm.github.io/docs/wasm-pack/prerequisites/non-rustup-setups.html
