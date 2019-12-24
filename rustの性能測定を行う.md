@@ -9,7 +9,7 @@ cargo profiler callgrind --bin ./target/release/profile_lisp -n 10
 ```
 結果(call)
 ```
-[kunohi@centos7-dev-docker rust-elisp]$ cargo profiler callgrind --bin ./target/release/profile_lisp -n 10
+# cargo profiler callgrind --bin ./target/release/profile_lisp -n 10
 
 Profiling profile_lisp with callgrind...
 
@@ -36,7 +36,7 @@ Total Instructions...2,735,309,494
 60,203,374 (2.2%) alloc.rs:__rdl_alloc
 -----------------------------------------------------------------------
 
-[kunohi@centos7-dev-docker rust-elisp]$
+#
 ```
 結果(cache)
 ```
