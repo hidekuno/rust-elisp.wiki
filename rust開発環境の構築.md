@@ -100,3 +100,18 @@ env_loggerの使い方
 ```
 RUST_LOG=weblisp=debug cargo run --bin weblisp
 ```
+
+
+ubuntuでのインストール記録(networkがproxy環境)
+```
+sudo apt-get install rustc
+sudo apt-get install cargo
+sudo apt-get install libstd-rust-dev-wasm32-cross
+sudo apt-get purge cargo
+sudo apt-get purge rustc
+sudo apt-get autoremove
+
+export http_proxy=192.168.33.4:8080
+export https_proxy=192.168.33.4:8080
+curl --proxy http://192.168.33.4:8080 https://sh.rustup.rs -sSf | sh -s -- -y
+```
