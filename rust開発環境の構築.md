@@ -115,3 +115,10 @@ export http_proxy=192.168.33.4:8080
 export https_proxy=192.168.33.4:8080
 curl --proxy http://192.168.33.4:8080 https://sh.rustup.rs -sSf | sh -s -- -y
 ```
+cargoのproxy対応
+```
+# cat ~/.cargo/config
+[http]
+proxy = "http://192.168.33.4:8080"
+#
+```
