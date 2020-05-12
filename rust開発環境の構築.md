@@ -122,3 +122,10 @@ cargoのproxy対応
 proxy = "http://192.168.33.4:8080"
 #
 ```
+
+npmのproxy対応
+```
+npm config list
+npm config set proxy http://192.168.33.4:8080
+npm config set https-proxy http://192.168.33.4:8080
+```
