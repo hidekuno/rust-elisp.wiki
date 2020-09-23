@@ -129,3 +129,11 @@ npm config list
 npm config set proxy http://192.168.33.4:8080
 npm config set https-proxy http://192.168.33.4:8080
 ```
+
+Linux－＞Windowsクロスコンパイル方法
+```
+cargo install cross
+export https_proxy=192.168.33.4:8080
+export http_proxy=192.168.33.4:8080
+RUSTUP_USE_CURL=1 cross build  --target x86_64-pc-windows-gnu --release  --bin lisp
+```
