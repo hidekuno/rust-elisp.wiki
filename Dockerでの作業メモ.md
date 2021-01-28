@@ -1,7 +1,7 @@
 build
 ```
-cd docker
-docker build --target=glisp -t hidekuno/rust-elisp --file=../Dockerfile .
+cd ${HOME}/rust-elisp/docker/glisp
+docker build --target=glisp -t hidekuno/rust-elisp --file=./Dockerfile .
 docker login
 docker push hidekuno/rust-elisp
 docker logout
