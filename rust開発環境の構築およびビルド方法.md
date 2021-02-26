@@ -135,6 +135,7 @@ Linux－＞Windowsクロスコンパイル方法
 cargo install cross
 export https_proxy=192.168.33.4:8080
 export http_proxy=192.168.33.4:8080
+rustup target add x86_64-pc-windows-gnu
 RUSTUP_USE_CURL=1 cross build  --target x86_64-pc-windows-gnu --release  --bin lisp
 ```
 
