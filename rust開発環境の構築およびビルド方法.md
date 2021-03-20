@@ -90,6 +90,12 @@ npm install
 npm run lisp
 ```
 
+npmへの実行手順
+```
+cd ${HOME}/rust-elisp/wasmlisp/pkg/
+npm publish --access=public
+```
+
 デバッガの導入
 ```
 sudo yum install rust-gdb
