@@ -35,7 +35,7 @@ cargo new --lib wasmlisp
 wasm-pack build --target web --out-dir web
 sh makeweb.sh
 cd web
-python -m http.server
+python3 -m http.server
 ```
 
 npmへの実行手順
