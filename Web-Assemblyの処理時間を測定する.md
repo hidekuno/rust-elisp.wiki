@@ -9,5 +9,5 @@
 |--------|--------| --------|--------|
 | macos | Intel(R) Core(TM) i5-5250U CPU @ 1.60GHz|firefox |8.786(s)|
 | macos | Intel(R) Core(TM) i5-5250U CPU @ 1.60GHz|chrome | 9.280(s)|
-|windows10 |Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz|chrome|4.716(s)|
 |windows10 |Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz|firefox|4.480(s)|
+|windows10 |Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz|chrome|4.716(s)|
