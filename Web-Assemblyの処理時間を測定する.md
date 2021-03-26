@@ -1,4 +1,4 @@
-## 測定用 program code 
+## 測定用code 
 ```
 (wasm-time ((square-limit fish 4) frame))
 ```
