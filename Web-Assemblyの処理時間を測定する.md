@@ -1,11 +1,3 @@
-## 準備用 program code
-```
-(load-url "z-learning/wasm-sicp.scm")
-(load-url "z-learning/wasm-sicp-data.scm")
-(define fish
-  (beside (below (rotate270 (flip-vert fish2)) (flip-horiz fish2))(below (flip-vert fish2)(rotate90 (flip-vert fish2)))))
-```
-
 ## 測定用 program code 
 ```
 (wasm-time ((square-limit fish 4) frame))
