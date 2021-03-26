@@ -33,7 +33,7 @@ wasm版の実行手順(web)
 ```
 cargo new --lib wasmlisp
 wasm-pack build --target web --out-dir web
-sh mweb.sh
+sh makeweb.sh
 cd web
 python -m http.server
 ```
