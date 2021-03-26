@@ -82,12 +82,18 @@ rustup target add wasm32-unknown-unknown
 cargo install wasm-pack
 ```
 
-wasm版の実行手順
+wasm版の実行手順(bundler)
 ```
 cargo new --lib wasmlisp
 wasm-pack build
 npm install
 npm run lisp
+```
+wasm版の実行手順(web)
+```
+cargo new --lib wasmlisp
+wasm-pack build --target web --out-dir web
+python -m http.server
 ```
 
 npmへの実行手順
