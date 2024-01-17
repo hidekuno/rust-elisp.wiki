@@ -1,4 +1,4 @@
-| コマンド  | オリジナル | rust | macOS |
+| コマンド  | オリジナル元 | rust | macOS |
 |--------|--------|--------|--------|
 | exa |ls|  cargo install exa|     brew install exa    |
 | bat |cat| cargo install bat |    brew install bat    |
